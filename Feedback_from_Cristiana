@@ -1,0 +1,7 @@
+What I liked: I really liked the way you structured your code, as well as how you went further into detail, making sure to not miss a thing (e.g. determining the best
+coordinates was definitely done in a different manner from mine, super cool!). 
+What I'd add: Maybe it is a personal thing, but I prefer having more detailed steps, describing what every piece of code does. While you do have that for chunks of 
+code, I am missing it for specific lines of code (e.g. what does every element from the plot_stat_map parantheses do?). I also understand avoiding this for esthetic
+reasons, it does have the potential to cluster the code :). 
+
+Super nice!!
