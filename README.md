@@ -8,16 +8,18 @@ Data source: Neurosynth https://neurosynth.org/analyses/terms/motivation/
 ## Project description
 This project visualizes brain regions associated with the psychological concept of motivation using Neurosynth fMRI data. The functional data are visualized on top of an anatomical MRI scan using Nilearn. A historgram is made to examine the distribution of positive z-score in the data.
 
-File
-Motivation_analysis.ipynb --> Jupyter Notebook containing the Python code and visualizations.
 
-anatomical.nii.gz --> Structural MRI data used as the anatomical background.
+## Table of Contents
 
-motivation_uniformity-test_z_FDR_0.01.nii.gz --> Functional statistical map for motivation
+| File | Description |
+| --- | --- |
+| `Motivation_analysis.ipynb` | Jupyter Notebook containing the Python code and visualizations. |
+| `anatomical.nii.gz` | Structural MRI data used as the anatomical background. |
+| `motivation_uniformity-test_z_FDR_0.01.nii.gz` | Functional statistical map for motivation. |
+| `README.md` | Project documentation. |
+| `Pull_request.png` | Screenshot of the submitted peer feedback. |
 
-README.md --> project documentation.
 
-Pull_request.png --> Screenshot of the submitted peer feedback 
 
 Packages used in Python
 - os: used to manage file paths.
